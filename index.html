@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="id">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Riset Produk Kecantikan Wanita — Trending 7 Hari</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{--bg:#0e0d12;--bg2:#16141c;--card:#1c1924;--card2:#262133;--ink:#f4f1f7;--muted:#a89fb3;--line:#322b40;--vio:#c084fc;--vio2:#f472b6;--good:#4ade80;--neg:#f87171;--star:#fbbf24}
+  html{-webkit-text-size-adjust:100%}
+  body{font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:780px;margin:0 auto;padding:18px 16px 70px}
+  header.top{background:radial-gradient(120% 140% at 0% 0%,#251733 0%,#16141c 55%);border:1px solid var(--line);border-radius:22px;padding:30px 24px;margin-bottom:16px}
+  .kicker{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--vio);font-weight:700}
+  header.top h1{font-size:27px;line-height:1.22;margin:12px 0 8px;font-weight:800}
+  header.top h1 .em{color:var(--vio)}
+  header.top p{color:var(--muted);font-size:14.5px}
+  .acct{display:inline-flex;align-items:center;gap:8px;margin-top:18px;background:linear-gradient(90deg,var(--vio),var(--vio2));color:#220d2a;padding:9px 18px;border-radius:999px;font-weight:700;font-size:13.5px}
+  .meta{display:flex;flex-wrap:wrap;gap:9px;margin:14px 0 8px}
+  .chip{background:var(--bg2);border:1px solid var(--line);border-radius:11px;padding:9px 13px;font-size:12.5px;color:var(--muted)}
+  .chip b{color:var(--ink)}
+  .legend{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);margin:14px 2px 22px}
+  .legend span{display:inline-flex;align-items:center;gap:7px}
+  .dot{width:9px;height:9px;border-radius:50%}
+  .crit{background:linear-gradient(180deg,#1f1629,#1c1924 60%);border:1px solid #45305c;border-radius:16px;padding:16px 18px;margin-bottom:22px}
+  .crit h3{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--vio);margin-bottom:9px}
+  .crit ul{list-style:none;display:grid;gap:7px}
+  .crit li{font-size:13px;color:#e2dae9;padding-left:20px;position:relative}
+  .crit li:before{content:"✓";position:absolute;left:0;color:var(--good);font-weight:800}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;margin-bottom:16px}
+  .card.star{border-color:#5a4520;background:linear-gradient(180deg,#241d12,#1c1924 45%)}
+  .card.top1{border-color:#54308a;background:linear-gradient(180deg,#221333,#1c1924 50%)}
+  .chead{display:flex;align-items:flex-start;gap:14px;margin-bottom:16px}
+  .rk{flex:none;width:46px;height:46px;border-radius:13px;background:var(--card2);border:1px solid var(--line);color:var(--vio);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:19px}
+  .card.star .rk{background:linear-gradient(135deg,var(--star),#f59e0b);color:#1a1208;border:none}
+  .card.top1 .rk{background:linear-gradient(135deg,var(--vio),var(--vio2));color:#220d2a;border:none}
+  .ctitle{flex:1;min-width:0}
+  .ctitle h2{font-size:18px;font-weight:750;line-height:1.32}
+  .tags{margin-top:7px;display:flex;gap:7px;flex-wrap:wrap}
+  .tag{font-size:10.5px;font-weight:700;padding:4px 10px;border-radius:999px;background:#292336;color:var(--muted);border:1px solid var(--line)}
+  .tag.starflag{background:#3a2c12;color:var(--star);border-color:#5a4520}
+  .tag.win{background:#13301f;color:var(--good);border-color:#2f5a3f}
+  .tag.vio{background:#261438;color:var(--vio);border-color:#54308a}
+  .tag.pink{background:#2e1422;color:#f472b6;border-color:#5a2c45}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:4px 0 18px}
+  .stat{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:10px 11px}
+  .stat.hl{background:#13241d;border-color:#2f5a3f}
+  .stat .l{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;font-weight:600}
+  .stat .v{font-size:15px;font-weight:750;margin-top:3px;color:var(--ink)}
+  .stat .v.pos{color:var(--good)}
+  .stat .v.neg{color:var(--neg)}
+  .stat .v.star{color:var(--star)}
+  .stat .v.conc{color:var(--good)}
+  .block{margin-top:13px;padding-top:13px;border-top:1px solid var(--line)}
+  .block:first-of-type{border-top:none;padding-top:0}
+  .block .lab{display:flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--vio);margin-bottom:5px}
+  .block.kw .lab{color:#7dd3fc}
+  .block.usp .lab{color:#f7c873}
+  .block p{font-size:14px;color:#ddd5e5}
+  .links{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+  .btn{flex:1 1 0;min-width:150px;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;padding:13px 16px;border-radius:13px;font-weight:700;font-size:13.5px;text-align:center}
+  .btn.shop{background:linear-gradient(90deg,var(--vio),var(--vio2));color:#220d2a}
+  .btn.kalo{background:transparent;color:var(--ink);border:1px solid var(--line)}
+  .btn:active{opacity:.8}
+  .tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:16px}
+  table.cmp{width:100%;border-collapse:collapse;background:var(--card);font-size:12.5px;min-width:660px}
+  table.cmp th,table.cmp td{padding:11px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+  table.cmp th{background:var(--bg2);font-weight:700;font-size:11px;text-transform:uppercase;color:var(--muted)}
+  table.cmp tr:last-child td{border-bottom:none}
+  table.cmp td.pos{color:var(--good);font-weight:650}
+  table.cmp td.neg{color:var(--neg);font-weight:650}
+  table.cmp td.star{color:var(--star);font-weight:650}
+  .sect-h{font-size:18px;font-weight:800;margin:32px 0 12px}
+  .note{background:#1f1629;border:1px solid #45305c;border-radius:14px;padding:15px 17px;font-size:13px;color:#ddc9f0;margin-top:16px}
+  .note.cy{background:#11231f;border-color:#27483f;color:#aee5da}
+  footer{text-align:center;color:var(--muted);font-size:12px;margin-top:34px;line-height:1.8}
+  @media(max-width:560px){.grid{grid-template-columns:repeat(2,1fr)}header.top h1{font-size:22px}.wrap{padding:14px 12px 56px}.btn{flex:1 1 100%}.ctitle h2{font-size:16.5px}}
+  </style></head><body><div class="wrap">
+
+  <header class="top">
+    <div class="kicker">Riset Produk · Niche Kecantikan Wanita 💜</div>
+    <h1>15 Produk Kecantikan <span class="em">Berpotensi</span> ✨</h1>
+    <p>Riset Kalodata buat planning konten afiliasi beauty — skincare, makeup, bodycare & parfum. Disaring dari penjualan massive (trending), growth wajar, dan <b>konsentrasi top-3 kreator &lt;40%</b> biar GMV nyebar rata & masih ada slot buat kreator baru.</p>
+    <div class="acct">💜 Niche Kecantikan Wanita</div>
+  </header>
+
+  <div class="meta">
+    <div class="chip">📅 Data trending: <b>4–10 Jul 2026 (7 hari)</b></div>
+    <div class="chip">🧮 Konsentrasi: <b>11 Jun–10 Jul 2026 (30 hari)</b></div>
+    <div class="chip">🗂️ <b>Perawatan &amp; Kecantikan</b> (semua sub)</div>
+    <div class="chip">📊 Sumber: <b>Kalodata · TikTok Shop ID</b></div>
+  </div>
+
+  <div class="crit">
+    <h3>🎯 Filter yang dipakai</h3>
+    <ul>
+      <li><b>Konsentrasi penjualan top-3 kreator &lt;40%</b> (30 hari) — GMV terdistribusi, bukan dikuasai 3 creator gede</li>
+      <li><b>Penjualan massive / trending</b> di kategori beauty 7 hari terakhir</li>
+      <li><b>Growth masuk akal</b> — dibuang yang &gt;999% &amp; yang nggak ada komisi affiliate (komisi 1% &amp; "-" dibuang)</li>
+      <li>Diurut prioritas konten: growth positif &amp; relevan dulu, lalu volume tinggi, terakhir growth melandai</li>
+    </ul>
+  </div>
+
+  <div class="legend">
+    <span><span class="dot" style="background:#4ade80"></span> Trending / growth sehat</span>
+    <span><span class="dot" style="background:#fbbf24"></span> Rising star — pantau ketat</span>
+    <span><span class="dot" style="background:#f87171"></span> Stok matang — growth melandai</span>
+  </div>
+
+  <!-- 1 -->
+  <div class="card top1">
+    <div class="chead">
+      <div class="rk">1</div>
+      <div class="ctitle">
+        <h2>MAYBELLINE Superstay Matte Ink Liquid</h2>
+        <div class="tags"><span class="tag pink">Makeup / Lip</span><span class="tag win">💰 Revenue #1 · Rp2,50 M</span><span class="tag win">🔥 +26,4%</span></div>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="stat"><div class="l">Pendapatan</div><div class="v">Rp2,50 M</div></div>
+      <div class="stat"><div class="l">Penjualan</div><div class="v">34.275</div></div>
+      <div class="stat"><div class="l">Pertumbuhan</div><div class="v pos">+26,4%</div></div>
+      <div class="stat"><div class="l">Harga</div><div class="v">~Rp73 RB</div></div>
+      <div class="stat"><div class="l">Komisi</div><div class="v">12%</div></div>
+      <div class="stat hl"><div class="l">Konsentrasi</div><div class="v conc">18,7%</div></div>
+    </div>
+    <div class="block"><span class="lab">🎯 Kenapa Berpotensi</span><p>Kombinasi yang hampir nggak masuk akal: revenue <b>Rp2,5 M</b> (#1 se-beauty), masih tumbuh +26,4%, komisi <b>12%</b> untuk brand global, dan konsentrasi cuma 18,7% dari <b>4.126 kreator</b>. Brand trust Maybelline bikin konversi gampang — tinggal bikin konten swatch yang bagus.</p></div>
+    <div class="block kw"><span class="lab">🎬 Konten yang Winning</span><p>Transfer-proof test (minum kopi, makan, wudhu-friendly claim check) + swatch shade. Hook: "Lip matte yang nggak pindah ke gelas — udah kubuktiin seharian."</p></div>
+    <div class="block usp"><span class="lab">⭐ USP</span><p>Long-lasting waterproof legendaris, brand global, komisi 12% — high trust, high volume, high komisi. Jarang ada tiga-tiganya.</p></div>
+    <div class="links">
+      <a class="btn shop" href="https://shop.tiktok.com/view/product/1729382420060341472" target="_blank">🛒 TikTok Shop</a>
+      <a class="btn kalo" href="https://www.kalodata.com/product/detail?id=1729382420060341472&language=id-ID&currency=IDR&region=ID&dateRange=%5B%222026-07-04%22%2C%222026-07-10%22%5D&cateValue=%5B%5B%22601450%22%5D%5D" target="_blank">📊 Detail Kalodata</a>
+    </div>
+  </div>
+
+  <!-- 2 -->
+  <div class="card">
+    <div class="chead">
+      <div class="rk">2</div>
+      <div class="ctitle">
+        <h2>SCARLETT Eau De Parfum 30ml</h2>
+        <div class="tags"><span class="tag vio">Parfum</span><span class="tag win">🔥 +26,1% · Volume 44.627</span></div>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="stat"><div class="l">Pendapatan</div><div class="v">Rp2,31 M</div></div>
+      <div class="stat"><div class="l">Penjualan</div><div class="v">44.627</div></div>
+      <div class="stat"><div class="l">Pertumbuhan</div><div class="v pos">+26,1%</div></div>
+      <div class="stat"><div class="l">Harga</div><div class="v">~Rp52 RB</div></div>
+      <div class="stat"><div class="l">Komisi</div><div class="v">4%</div></div>
+      <div class="stat hl"><div class="l">Konsentrasi</div><div class="v conc">27,9%</div></div>
+    </div>
+    <div class="block"><span class="lab">🎯 Kenapa Berpotensi</span><p>Volume <b>44.627</b> dalam 7 hari — terbanyak di list, growth +26,1%, konsentrasi 27,9% (3.081 kreator). Komisi 4% kecil tapi ketutup volume & harga impulse 52rb. Parfum lokal dengan storytelling wangi = format konten yang gampang banget diproduksi massal.</p></div>
+    <div class="block kw"><span class="lab">🎬 Konten yang Winning</span><p>"Wangi yang bikin ditanyain orang" + rekomendasi shade per occasion. Hook: "Parfum 50 ribu yang wanginya kayak parfum mall."</p></div>
+    <div class="block usp"><span class="lab">⭐ USP</span><p>EDP + Extrait tahan lama, brand lokal proven, harga impulse — mesin volume.</p></div>
+    <div class="links">
+      <a class="btn shop" href="https://shop.tiktok.com/view/product/1732312751270364536" target="_blank">🛒 TikTok Shop</a>
+      <a class="btn kalo" href="https://www.kalodata.com/product/detail?id=1732312751270364536&language=id-ID&currency=IDR&region=ID&dateRange=%5B%222026-07-04%22%2C%222026-07-10%22%5D&cateValue=%5B%5B%22601450%22%5D%5D" target="_blank">📊 Detail Kalodata</a>
+    </div>
+  </div>
+
+  <!-- 3 -->
+  <div class="card star">
+    <div class="chead">
+      <div class="rk">3</div>
+      <div class="ctitle">
+        <h2>Vaseline UV Extra Bright Lotion (Bundle Free 2x Lotion)</h2>
+        <div class="tags"><span class="tag vio">Bodycare / Lotion</span><span class="tag starflag">★ Rising Star</span><span class="tag win">🔥 +151,9%</span></div>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="stat"><div class="l">Pendapatan</div><div class="v">Rp621,84 JT</div></div>
+      <div class="stat"><div class="l">Penjualan</div><div class="v">6.845</div></div>
+      <div class="stat"><div class="l">Pertumbuhan</div><div class="v star">+151,9%</div></div>
+      <div class="stat"><div class="l">Harga</div><div class="v">~Rp91 RB</div></div>
+      <div class="stat"><div class="l">Komisi</div><div class="v">8%</div></div>
+      <div class="stat hl"><div class="l">Konsentrasi</div><div class="v conc">31,2%</div></div>
+    </div>
+    <div class="block"><span class="lab">🎯 Kenapa Berpotensi</span><p>Growth tertinggi yang lolos filter: <b>+151,9%</b> — 2,5x dalam seminggu, dan ini brand Unilever, bukan produk abal. Konsentrasi 31,2% (722 kreator), komisi 8%. Bundle free 2x lotion travel bikin value perception naik. Momentum lagi panas banget.</p></div>
+    <div class="block kw"><span class="lab">🎬 Konten yang Winning</span><p>Rutinitas pagi "lotion + UV protection sekali jalan" + bonus unboxing. Hook: "Lotion yang ada UV filter-nya — nggak perlu double layer sunscreen badan."</p></div>
+    <div class="block usp"><span class="lab">⭐ USP</span><p>Brand trust Vaseline, UV protection + brightening, bonus bundle — closing gampang, lagi momentum.</p></div>
+    <div class="links">
+      <a class="btn shop" href="https://shop.tiktok.com/view/product/1731068340778993160" target="_blank">🛒 TikTok Shop</a>
+      <a class="btn kalo" href="https://www.kalodata.com/product/detail?id=1731068340778993160&language=id-ID&currency=IDR&region=ID&dateRange=%5B%222026-07-04%22%2C%222026-07-10%22%5D&cateValue=%5B%5B%22601450%22%5D%5D" target="_blank">📊 Detail Kalodata</a>
+    </div>
+  </div>
+
+  <!-- 4 -->
+  <div class="card star">
+    <div class="chead">
+      <div class="rk">4</div>
+      <div class="ctitle">
+        <h2>JJ Glow Sabun Gluta Pink — Bundle 5 Box (10 Sabun)</h2>
+        <div class="tags"><span class="tag vio">Bodycare / Sabun</span><span class="tag starflag">★ Rising Star</span><span class="tag win">🔥 +131,1%</span></div>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="stat"><div class="l">Pendapatan</div><div class="v">Rp950,38 JT</div></div>
+      <div class="stat"><div class="l">Penjualan</div><div class="v">9.426</div></div>
+      <div class="stat"><div class="l">Pertumbuhan</div><div class="v star">+131,1%</div></div>
+      <div class="stat"><div class="l">Harga</div><div class="v">~Rp101 RB</div></div>
+      <div class="stat"><div class="l">Komisi</div><div class="v">10%</div></div>
+      <div class="stat hl"><div class="l">Konsentrasi</div><div class="v conc">37,5%</div></div>
+    </div>
+    <div class="block"><span class="lab">🎯 Kenapa Berpotensi</span><p>Versi bundle dari sabun gluta yang lagi viral — growth <b>+131,1%</b>, revenue Rp950 JT, komisi 10% di AOV 100rb (±10rb per closing). Menariknya: versi satuannya udah jenuh (konsentrasi 49%), tapi versi bundle ini masih 37,5% — pintu masuk yang lebih fair buat kreator baru.</p></div>
+    <div class="block kw"><span class="lab">🎬 Konten yang Winning</span><p>Math konten: harga per sabun kalau beli bundle vs satuan + testimoni glowing. Hook: "Beli 5 box dapet 10 sabun — hitungannya jatohnya setengah harga."</p></div>
+    <div class="block usp"><span class="lab">⭐ USP</span><p>Value bundle 10 sabun + 2 jaring, gluta pink yang udah proven demand-nya, komisi 10%.</p></div>
+    <div class="links">
+      <a class="btn shop" href="https://shop.tiktok.com/view/product/1735309730223850585" target="_blank">🛒 TikTok Shop</a>
+      <a class="btn kalo" href="https://www.kalodata.com/product/detail?id=1735309730223850585&language=id-ID&currency=IDR&region=ID&dateRange=%5B%222026-07-04%22%2C%222026-07-10%22%5D&cateValue=%5B%5B%22601450%22%5D%5D" target="_blank">📊 Detail Kalodata</a>
+    </div>
+  </div>
+
+  <!-- 5 -->
+  <div class="card star">
+    <div class="chead">
+      <div class="rk">5</div>
+      <div class="ctitle">
+        <h2>GLUTATHIONE Body Scrub Tone Up Booster</h2>
+        <div class="tags"><span class="tag vio">Bodycare / Scrub</span><span class="tag starflag">★ Rising Star</span><span class="tag win">🔥 +107,3% · Komisi 12%</span></div>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="stat"><div class="l">Pendapatan</div><div class="v">Rp594,06 JT</div></div>
+      <div class="stat"><div class="l">Penjualan</div><div class="v">9.059</div></div>
+      <div class="stat"><div class="l">Pertumbuhan</div><div class="v star">+107,3%</div></div>
+      <div class="stat"><div class="l">Harga</div><div class="v">~Rp66 RB</div></div>
+      <div class="stat"><div class="l">Komisi</div><div class="v">12%</div></div>
+      <div class="stat hl"><div class="l">Konsentrasi</div><div class="v conc">32,7%</div></div>
+    </div>
+    <div class="block"><span class="lab">🎯 Kenapa Berpotensi</span><p>Growth <b>+107,3%</b> + komisi <b>12%</b> — kombinasi momentum dan margin. Konsentrasi 32,7% (1.039 kreator). Tren gluta bodycare lagi kuat banget (ada 4 produk gluta di top 50), dan scrub adalah format yang paling visual buat konten before-after tekstur.</p></div>
+    <div class="block kw"><span class="lab">🎬 Konten yang Winning</span><p>ASMR scrub + tekstur butiran + hasil cerah di kamera. Hook: "Body scrub gluta yang butirannya beneran kerasa ngangkat daki."</p></div>
+    <div class="block usp"><span class="lab">⭐ USP</span><p>Glutathione tone-up, format scrub yang visual banget, komisi 12% — konten gampang, cuan tebel.</p></div>
+    <div class="links">
+      <a class="btn shop" href="https://shop.tiktok.com/view/product/1731142475518870744" target="_blank">🛒 TikTok Shop</a>
+      <a class="btn kalo" href="https://www.kalodata.com/product/detail?id=1731142475518870744&language=id-ID&currency=IDR&region=ID&dateRange=%5B%222026-07-04%22%2C%222026-07-10%22%5D&cateValue=%5B%5B%22601450%22%5D%5D" target="_blank">📊 Detail Kalodata</a>
+    </div>
+  </div>
+
+  <!-- 6 -->
+  <div class="card star">
+    <div class="chead">
+      <div class="rk">6</div>
+      <div class="ctitle">
+        <h2>PERFACE Tone Up Cream (Lazy Cream)</h2>
+        <div class="tags"><span class="tag pink">Skincare / Tone Up</span><span class="tag starflag">★ Rising Star</span><span class="tag win">🔥 +83,1% · Volume 27.730</span></div>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="stat"><div class="l">Pendapatan</div><div class="v">Rp687,37 JT</div></div>
+      <div class="stat"><div class="l">Penjualan</div><div class="v">27.730</div></div>
+      <div class="stat"><div class="l">Pertumbuhan</div><div class="v star">+83,1%</div></div>
+      <div class="stat"><div class="l">Harga</div><div class="v">~Rp25 RB</div></div>
+      <div class="stat"><div class="l">Komisi</div><div class="v">10%</div></div>
+      <div class="stat hl"><div class="l">Konsentrasi</div><div class="v conc">36,5%</div></div>
+    </div>
+    <div class="block"><span class="lab">🎯 Kenapa Berpotensi</span><p>Volume 27.730 + growth +83,1% di harga <b>25rb</b> — definisi impulse buy. Komisi 10%, konsentrasi 36,5% (1.560 kreator). Konsep "lazy cream" (tone up instan tanpa ribet) = pain point cewek yang buru-buru tiap pagi. Konten before-after-nya instan keliatan.</p></div>
+    <div class="block kw"><span class="lab">🎬 Konten yang Winning</span><p>Before-after setengah muka + GRWM 1 menit. Hook: "Cream buat yang males skincare-an panjang tapi mau keliatan cerah."</p></div>
+    <div class="block usp"><span class="lab">⭐ USP</span><p>Tone up instan sekali oles, 25rb doang, hasil visual langsung — konversi cepet banget.</p></div>
+    <div class="links">
+      <a class="btn shop" href="https://shop.tiktok.com/view/product/1731451969643709817" target="_blank">🛒 TikTok Shop</a>
+      <a class="btn kalo" href="https://www.kalodata.com/product/detail?id=1731451969643709817&language=id-ID&currency=IDR&region=ID&dateRange=%5B%222026-07-04%22%2C%222026-07-10%22%5D&cateValue=%5B%5B%22601450%22%5D%5D" target="_blank">📊 Detail Kalodata</a>
+    </div>
+  </div>
+
+  <!-- 7 -->
+  <div class="card">
+    <div class="chead">
+      <div class="rk">7</div>
+      <div class="ctitle">
+        <h2>Noera 10% Alpha Arbutin Whitening Body Serum</h2>
+        <div class="tags"><span class="tag vio">Bodycare / Serum</span><span class="tag win">🔥 +80% · AOV Rp375 RB</span></div>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="stat"><div class="l">Pendapatan</div><div class="v">Rp714,50 JT</div></div>
+      <div class="stat"><div class="l">Penjualan</div><div class="v">1.906</div></div>
+      <div class="stat"><div class="l">Pertumbuhan</div><div class="v pos">+80,0%</div></div>
+      <div class="stat"><div class="l">Harga</div><div class="v">~Rp375 RB</div></div>
+      <div class="stat"><div class="l">Komisi</div><div class="v">5%</div></div>
+      <div class="stat hl"><div class="l">Konsentrasi</div><div class="v conc">34,7%</div></div>
+    </div>
+    <div class="block"><span class="lab">🎯 Kenapa Berpotensi</span><p>Main di segmen premium: AOV <b>Rp375 RB</b> — komisi 5% = ±18rb per closing, tertinggi per-transaksi di list ini. Growth +80%, konsentrasi 34,7% (523 kreator). Audience-nya beda: yang udah gagal pakai produk murah dan mau invest. Konten edukasi kandungan (arbutin 10%) works di sini.</p></div>
+    <div class="block kw"><span class="lab">🎬 Konten yang Winning</span><p>Edukasi "kenapa arbutin 10% beda" + review jujur progress mingguan. Hook: "Body serum yang harganya masuk akal kalau kamu ngerti isinya."</p></div>
+    <div class="block usp"><span class="lab">⭐ USP</span><p>Konsentrasi arbutin tinggi, positioning premium — cuan per closing paling gede, audience less price-sensitive.</p></div>
+    <div class="links">
+      <a class="btn shop" href="https://shop.tiktok.com/view/product/1732033441173505904" target="_blank">🛒 TikTok Shop</a>
+      <a class="btn kalo" href="https://www.kalodata.com/product/detail?id=1732033441173505904&language=id-ID&currency=IDR&region=ID&dateRange=%5B%222026-07-04%22%2C%222026-07-10%22%5D&cateValue=%5B%5B%22601450%22%5D%5D" target="_blank">📊 Detail Kalodata</a>
+    </div>
+  </div>
+
+  <!-- 8 -->
+  <div class="card">
+    <div class="chead">
+      <div class="rk">8</div>
+      <div class="ctitle">
+        <h2>PRETTYME Foundy Balm & Velvet Blush Duo</h2>
+        <div class="tags"><span class="tag pink">Makeup / Complexion</span><span class="tag win">🔥 +70,4%</span></div>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="stat"><div class="l">Pendapatan</div><div class="v">Rp799,39 JT</div></div>
+      <div class="stat"><div class="l">Penjualan</div><div class="v">6.914</div></div>
+      <div class="stat"><div class="l">Pertumbuhan</div><div class="v pos">+70,4%</div></div>
+      <div class="stat"><div class="l">Harga</div><div class="v">~Rp116 RB</div></div>
+      <div class="stat"><div class="l">Komisi</div><div class="v">6%</div></div>
+      <div class="stat hl"><div class="l">Konsentrasi</div><div class="v conc">33,5%</div></div>
+    </div>
+    <div class="block"><span class="lab">🎯 Kenapa Berpotensi</span><p>Bundling foundation balm + blush dengan growth +70,4% dan revenue hampir Rp800 JT. Konsentrasi 33,5% (577 kreator) — belum terlalu rame dibanding demand-nya. Format duo = konten "one brand makeup look" yang lagi disukai algoritma.</p></div>
+    <div class="block kw"><span class="lab">🎬 Konten yang Winning</span><p>GRWM cuma pakai 2 produk ini + swatch shade blush. Hook: "Muka fresh cuma modal 2 produk — foundy balm sama blush ini."</p></div>
+    <div class="block usp"><span class="lab">⭐ USP</span><p>Duo complexion praktis, finish velvet yang lagi tren, satu paket langsung jadi look.</p></div>
+    <div class="links">
+      <a class="btn shop" href="https://shop.tiktok.com/view/product/1733642949871437765" target="_blank">🛒 TikTok Shop</a>
+      <a class="btn kalo" href="https://www.kalodata.com/product/detail?id=1733642949871437765&language=id-ID&currency=IDR&region=ID&dateRange=%5B%222026-07-04%22%2C%222026-07-10%22%5D&cateValue=%5B%5B%22601450%22%5D%5D" target="_blank">📊 Detail Kalodata</a>
+    </div>
+  </div>
+
+  <!-- 9 -->
+  <div class="card">
+    <div class="chead">
+      <div class="rk">9</div>
+      <div class="ctitle">
+        <h2>Moicare Brightening Underarm — Pencerah Ketiak</h2>
+        <div class="tags"><span class="tag vio">Bodycare / Underarm</span><span class="tag win">🔥 +45,6% · Komisi 15%</span></div>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="stat"><div class="l">Pendapatan</div><div class="v">Rp745,77 JT</div></div>
+      <div class="stat"><div class="l">Penjualan</div><div class="v">34.968</div></div>
+      <div class="stat"><div class="l">Pertumbuhan</div><div class="v pos">+45,6%</div></div>
+      <div class="stat"><div class="l">Harga</div><div class="v">~Rp21 RB</div></div>
+      <div class="stat"><div class="l">Komisi</div><div class="v">15%</div></div>
+      <div class="stat hl"><div class="l">Konsentrasi</div><div class="v conc">35,4%</div></div>
+    </div>
+    <div class="block"><span class="lab">🎯 Kenapa Berpotensi</span><p>Komisi <b>15%</b> — tertinggi di list, plus volume monster 34.968/minggu di harga 21rb. Growth +45,6%, konsentrasi 35,4% (2.594 kreator). Problem ketiak gelap = pain point yang jarang diomongin terang-terangan tapi search demand-nya gede — konten relate langsung nyangkut.</p></div>
+    <div class="block kw"><span class="lab">🎬 Konten yang Winning</span><p>Storytelling "insecure angkat tangan" + progress pemakaian. Hook: "Yang suka mikir dua kali mau pakai tank top — ini buat kamu."</p></div>
+    <div class="block usp"><span class="lab">⭐ USP</span><p>Niacinamide + collagen, harga 21rb siapa aja bisa checkout, komisi 15% — volume × margin sama-sama dapet.</p></div>
+    <div class="links">
+      <a class="btn shop" href="https://shop.tiktok.com/view/product/1729678876513437868" target="_blank">🛒 TikTok Shop</a>
+      <a class="btn kalo" href="https://www.kalodata.com/product/detail?id=1729678876513437868&language=id-ID&currency=IDR&region=ID&dateRange=%5B%222026-07-04%22%2C%222026-07-10%22%5D&cateValue=%5B%5B%22601450%22%5D%5D" target="_blank">📊 Detail Kalodata</a>
+    </div>
+  </div>
+
+  <!-- 10 -->
+  <div class="card">
+    <div class="chead">
+      <div class="rk">10</div>
+      <div class="ctitle">
+        <h2>Glad2Glow Micellar Water Mugwort 300ml</h2>
+        <div class="tags"><span class="tag pink">Skincare / Cleanser</span><span class="tag win">🔥 +53,6%</span></div>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="stat"><div class="l">Pendapatan</div><div class="v">Rp505,10 JT</div></div>
+      <div class="stat"><div class="l">Penjualan</div><div class="v">14.035</div></div>
+      <div class="stat"><div class="l">Pertumbuhan</div><div class="v pos">+53,6%</div></div>
+      <div class="stat"><div class="l">Harga</div><div class="v">~Rp36 RB</div></div>
+      <div class="stat"><div class="l">Komisi</div><div class="v">3%</div></div>
+      <div class="stat hl"><div class="l">Konsentrasi</div><div class="v conc">21,5%</div></div>
+    </div>
+    <div class="block"><span class="lab">🎯 Kenapa Berpotensi</span><p>Growth +53,6% dengan konsentrasi 21,5% (2.317 kreator) — distribusi sehat. Komisi 3% kecil, tapi Glad2Glow lagi jadi brand paling panas di TikTok Shop beauty (7 produk di top 50) — numpang ekosistem brand yang lagi naik itu strategi valid.</p></div>
+    <div class="block kw"><span class="lab">🎬 Konten yang Winning</span><p>Demo angkat makeup waterproof 1 kapas + kandungan mugwort. Hook: "Micellar yang sekali usap bersih — nggak perlu gosok-gosok."</p></div>
+    <div class="block usp"><span class="lab">⭐ USP</span><p>300ml value size, mugwort calming, brand momentum Glad2Glow — konversi ke-bantu nama besar.</p></div>
+    <div class="links">
+      <a class="btn shop" href="https://shop.tiktok.com/view/product/1730604079728264482" target="_blank">🛒 TikTok Shop</a>
+      <a class="btn kalo" href="https://www.kalodata.com/product/detail?id=1730604079728264482&language=id-ID&currency=IDR&region=ID&dateRange=%5B%222026-07-04%22%2C%222026-07-10%22%5D&cateValue=%5B%5B%22601450%22%5D%5D" target="_blank">📊 Detail Kalodata</a>
+    </div>
+  </div>
+
+  <!-- 11 -->
+  <div class="card">
+    <div class="chead">
+      <div class="rk">11</div>
+      <div class="ctitle">
+        <h2>ELFORMULA Intensive Peeling Solution</h2>
+        <div class="tags"><span class="tag pink">Skincare / Exfoliator</span><span class="tag win">🔥 +39,2% · Konsentrasi 15,7%</span></div>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="stat"><div class="l">Pendapatan</div><div class="v">Rp549,88 JT</div></div>
+      <div class="stat"><div class="l">Penjualan</div><div class="v">8.115</div></div>
+      <div class="stat"><div class="l">Pertumbuhan</div><div class="v pos">+39,2%</div></div>
+      <div class="stat"><div class="l">Harga</div><div class="v">~Rp68 RB</div></div>
+      <div class="stat"><div class="l">Komisi</div><div class="v">5%</div></div>
+      <div class="stat hl"><div class="l">Konsentrasi</div><div class="v conc">15,7%</div></div>
+    </div>
+    <div class="block"><span class="lab">🎯 Kenapa Berpotensi</span><p>Konsentrasi <b>15,7%</b> — terendah di list beauty, GMV nyebar ke 1.927 kreator. Growth +39,2% stabil. Peeling serum = kategori yang butuh edukasi, dan kreator yang bisa jelasin cara pakai dengan bener biasanya menang kepercayaan (dan konversi).</p></div>
+    <div class="block kw"><span class="lab">🎬 Konten yang Winning</span><p>Edukasi cara pakai peeling yang aman buat pemula + tekstur hasil. Hook: "Peeling itu bukan buat tiap hari — gini cara pakainya biar glowing, bukan iritasi."</p></div>
+    <div class="block usp"><span class="lab">⭐ USP</span><p>Exfoliating serum proven, panggung paling kosong di list — kreator edukasi bisa jadi top seller di sini.</p></div>
+    <div class="links">
+      <a class="btn shop" href="https://shop.tiktok.com/view/product/1729383875117483359" target="_blank">🛒 TikTok Shop</a>
+      <a class="btn kalo" href="https://www.kalodata.com/product/detail?id=1729383875117483359&language=id-ID&currency=IDR&region=ID&dateRange=%5B%222026-07-04%22%2C%222026-07-10%22%5D&cateValue=%5B%5B%22601450%22%5D%5D" target="_blank">📊 Detail Kalodata</a>
+    </div>
+  </div>
+
+  <!-- 12 -->
+  <div class="card">
+    <div class="chead">
+      <div class="rk">12</div>
+      <div class="ctitle">
+        <h2>Glad2Glow Deep Pore Clean Facial Wash Charcoal</h2>
+        <div class="tags"><span class="tag pink">Skincare / Facial Wash</span><span class="tag win">🔥 +35,8% · Volume 19.677</span></div>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="stat"><div class="l">Pendapatan</div><div class="v">Rp750,33 JT</div></div>
+      <div class="stat"><div class="l">Penjualan</div><div class="v">19.677</div></div>
+      <div class="stat"><div class="l">Pertumbuhan</div><div class="v pos">+35,8%</div></div>
+      <div class="stat"><div class="l">Harga</div><div class="v">~Rp38 RB</div></div>
+      <div class="stat"><div class="l">Komisi</div><div class="v">3%</div></div>
+      <div class="stat hl"><div class="l">Konsentrasi</div><div class="v conc">34,5%</div></div>
+    </div>
+    <div class="block"><span class="lab">🎯 Kenapa Berpotensi</span><p>Volume 19.677 + growth +35,8% — facial wash charcoal-nya Glad2Glow lagi ngikutin momentum brand-nya. Konsentrasi 34,5% dari 662 kreator. Komisi 3%, jadi ini produk "traffic builder" — enak dipasangin sama produk komisi gede di keranjang yang sama.</p></div>
+    <div class="block kw"><span class="lab">🎬 Konten yang Winning</span><p>Demo busa + tes minyak sebelum-sesudah. Hook: "Facial wash charcoal buat muka yang kilangnya udah level minyak goreng."</p></div>
+    <div class="block usp"><span class="lab">⭐ USP</span><p>Charcoal deep clean, volume gede harga 38rb — cocok jadi produk pancingan traffic keranjang.</p></div>
+    <div class="links">
+      <a class="btn shop" href="https://shop.tiktok.com/view/product/1732313150259299618" target="_blank">🛒 TikTok Shop</a>
+      <a class="btn kalo" href="https://www.kalodata.com/product/detail?id=1732313150259299618&language=id-ID&currency=IDR&region=ID&dateRange=%5B%222026-07-04%22%2C%222026-07-10%22%5D&cateValue=%5B%5B%22601450%22%5D%5D" target="_blank">📊 Detail Kalodata</a>
+    </div>
+  </div>
+
+  <!-- 13 -->
+  <div class="card">
+    <div class="chead">
+      <div class="rk">13</div>
+      <div class="ctitle">
+        <h2>TIMEPHORIA Stellar Dust Lip Stain 5ML</h2>
+        <div class="tags"><span class="tag pink">Makeup / Lip</span><span class="tag win">🔥 +32,1%</span></div>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="stat"><div class="l">Pendapatan</div><div class="v">Rp689,98 JT</div></div>
+      <div class="stat"><div class="l">Penjualan</div><div class="v">11.468</div></div>
+      <div class="stat"><div class="l">Pertumbuhan</div><div class="v pos">+32,1%</div></div>
+      <div class="stat"><div class="l">Harga</div><div class="v">~Rp60 RB</div></div>
+      <div class="stat"><div class="l">Komisi</div><div class="v">5%</div></div>
+      <div class="stat hl"><div class="l">Konsentrasi</div><div class="v conc">18,2%</div></div>
+    </div>
+    <div class="block"><span class="lab">🎯 Kenapa Berpotensi</span><p>Brand lokal TIMEPHORIA lagi double-trending (2 produk lip di top list). Stain 5ml ini growth +32,1%, konsentrasi <b>18,2%</b> (1.488 kreator) — jauh dari jenuh. Lip stain finish natural = tren "clean girl makeup" yang masih naik.</p></div>
+    <div class="block kw"><span class="lab">🎬 Konten yang Winning</span><p>Swatch semua shade + layering buat ombre lips. Hook: "Lip stain yang hasilnya kayak abis makan stroberi — natural banget."</p></div>
+    <div class="block usp"><span class="lab">⭐ USP</span><p>Stain ringan tahan lama, shade range Indonesian-skin-friendly, brand lokal yang lagi naik daun.</p></div>
+    <div class="links">
+      <a class="btn shop" href="https://shop.tiktok.com/view/product/1730789506263844141" target="_blank">🛒 TikTok Shop</a>
+      <a class="btn kalo" href="https://www.kalodata.com/product/detail?id=1730789506263844141&language=id-ID&currency=IDR&region=ID&dateRange=%5B%222026-07-04%22%2C%222026-07-10%22%5D&cateValue=%5B%5B%22601450%22%5D%5D" target="_blank">📊 Detail Kalodata</a>
+    </div>
+  </div>
+
+  <!-- 14 -->
+  <div class="card">
+    <div class="chead">
+      <div class="rk">14</div>
+      <div class="ctitle">
+        <h2>TIMEPHORIA Eternal Lip Matte 4ML</h2>
+        <div class="tags"><span class="tag pink">Makeup / Lip</span><span class="tag win">🔥 +19,3% · Rp1,02 M</span></div>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="stat"><div class="l">Pendapatan</div><div class="v">Rp1,02 M</div></div>
+      <div class="stat"><div class="l">Penjualan</div><div class="v">17.825</div></div>
+      <div class="stat"><div class="l">Pertumbuhan</div><div class="v pos">+19,3%</div></div>
+      <div class="stat"><div class="l">Harga</div><div class="v">~Rp57 RB</div></div>
+      <div class="stat"><div class="l">Komisi</div><div class="v">5%</div></div>
+      <div class="stat hl"><div class="l">Konsentrasi</div><div class="v conc">21,8%</div></div>
+    </div>
+    <div class="block"><span class="lab">🎯 Kenapa Berpotensi</span><p>Kakaknya rank 13 — revenue tembus <b>Rp1,02 M</b>, volume 17.825, masih tumbuh +19,3%. Konsentrasi 21,8% (1.430 kreator). Lip matte-nya udah proven, jadi bisa sekalian dikontenin bareng lip stain-nya buat konten compare "matte vs stain".</p></div>
+    <div class="block kw"><span class="lab">🎬 Konten yang Winning</span><p>Compare Eternal Matte vs Stellar Stain — 1 konten, 2 produk, 2 link. Hook: "Tim lip matte apa tim lip stain? Kubandingin dua-duanya."</p></div>
+    <div class="block usp"><span class="lab">⭐ USP</span><p>Lip matte lokal Rp1M+ revenue yang belum jenuh, sinergis dikontenin bareng produk sebrand.</p></div>
+    <div class="links">
+      <a class="btn shop" href="https://shop.tiktok.com/view/product/1730816572506277165" target="_blank">🛒 TikTok Shop</a>
+      <a class="btn kalo" href="https://www.kalodata.com/product/detail?id=1730816572506277165&language=id-ID&currency=IDR&region=ID&dateRange=%5B%222026-07-04%22%2C%222026-07-10%22%5D&cateValue=%5B%5B%22601450%22%5D%5D" target="_blank">📊 Detail Kalodata</a>
+    </div>
+  </div>
+
+  <!-- 15 -->
+  <div class="card">
+    <div class="chead">
+      <div class="rk">15</div>
+      <div class="ctitle">
+        <h2>NCO Onyx Eau de Parfum</h2>
+        <div class="tags"><span class="tag vio">Parfum / Unisex</span><span class="tag">Volume 35.404 · Komisi 10%</span></div>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="stat"><div class="l">Pendapatan</div><div class="v">Rp777,60 JT</div></div>
+      <div class="stat"><div class="l">Penjualan</div><div class="v">35.404</div></div>
+      <div class="stat"><div class="l">Pertumbuhan</div><div class="v pos">+16,8%</div></div>
+      <div class="stat"><div class="l">Harga</div><div class="v">~Rp22 RB</div></div>
+      <div class="stat"><div class="l">Komisi</div><div class="v">10%</div></div>
+      <div class="stat hl"><div class="l">Konsentrasi</div><div class="v conc">23,1%</div></div>
+    </div>
+    <div class="block"><span class="lab">🎯 Kenapa Berpotensi</span><p>Volume 35.404 di harga <b>22rb</b> dengan komisi 10% — mesin closing receh yang jalan terus. Growth +16,8%, konsentrasi 23,1% (2.345 kreator). Parfum unisex = audience-nya dobel, dan harga segini orang checkout tanpa mikir.</p></div>
+    <div class="block kw"><span class="lab">🎬 Konten yang Winning</span><p>"Parfum 22 ribu yang wanginya kayak niche fragrance" + layering tips. Hook: "Kalau ada yang nanya wangi apa, jangan kaget harganya."</p></div>
+    <div class="block usp"><span class="lab">⭐ USP</span><p>Harga super impulse, unisex, komisi 10% — enak buat konten volume harian & bundle keranjang.</p></div>
+    <div class="links">
+      <a class="btn shop" href="https://shop.tiktok.com/view/product/1730172016358360249" target="_blank">🛒 TikTok Shop</a>
+      <a class="btn kalo" href="https://www.kalodata.com/product/detail?id=1730172016358360249&language=id-ID&currency=IDR&region=ID&dateRange=%5B%222026-07-04%22%2C%222026-07-10%22%5D&cateValue=%5B%5B%22601450%22%5D%5D" target="_blank">📊 Detail Kalodata</a>
+    </div>
+  </div>
+
+  <div class="sect-h">📋 Tabel Perbandingan</div>
+  <div class="tablewrap">
+  <table class="cmp">
+    <tr><th>#</th><th>Produk</th><th>Sub</th><th>Pendapatan</th><th>Terjual</th><th>Growth</th><th>Komisi</th><th>Konsentrasi</th></tr>
+    <tr><td>1</td><td>MAYBELLINE Superstay Matte Ink</td><td>Makeup</td><td>Rp2,50 M</td><td>34.275</td><td class="pos">+26,4%</td><td>12%</td><td>18,7%</td></tr>
+    <tr><td>2</td><td>SCARLETT EDP 30ml</td><td>Parfum</td><td>Rp2,31 M</td><td>44.627</td><td class="pos">+26,1%</td><td>4%</td><td>27,9%</td></tr>
+    <tr><td>3</td><td>Vaseline UV Extra Bright Bundle</td><td>Body</td><td>Rp621,84 JT</td><td>6.845</td><td class="star">+151,9%</td><td>8%</td><td>31,2%</td></tr>
+    <tr><td>4</td><td>JJ Glow Bundle 5 Box</td><td>Body</td><td>Rp950,38 JT</td><td>9.426</td><td class="star">+131,1%</td><td>10%</td><td>37,5%</td></tr>
+    <tr><td>5</td><td>GLUTATHIONE Body Scrub</td><td>Body</td><td>Rp594,06 JT</td><td>9.059</td><td class="star">+107,3%</td><td>12%</td><td>32,7%</td></tr>
+    <tr><td>6</td><td>PERFACE Tone Up Cream</td><td>Skincare</td><td>Rp687,37 JT</td><td>27.730</td><td class="star">+83,1%</td><td>10%</td><td>36,5%</td></tr>
+    <tr><td>7</td><td>Noera Alpha Arbutin Serum</td><td>Body</td><td>Rp714,50 JT</td><td>1.906</td><td class="pos">+80,0%</td><td>5%</td><td>34,7%</td></tr>
+    <tr><td>8</td><td>PRETTYME Foundy Balm Duo</td><td>Makeup</td><td>Rp799,39 JT</td><td>6.914</td><td class="pos">+70,4%</td><td>6%</td><td>33,5%</td></tr>
+    <tr><td>9</td><td>Moicare Underarm</td><td>Body</td><td>Rp745,77 JT</td><td>34.968</td><td class="pos">+45,6%</td><td>15%</td><td>35,4%</td></tr>
+    <tr><td>10</td><td>Glad2Glow Micellar Water</td><td>Skincare</td><td>Rp505,10 JT</td><td>14.035</td><td class="pos">+53,6%</td><td>3%</td><td>21,5%</td></tr>
+    <tr><td>11</td><td>ELFORMULA Peeling Solution</td><td>Skincare</td><td>Rp549,88 JT</td><td>8.115</td><td class="pos">+39,2%</td><td>5%</td><td>15,7%</td></tr>
+    <tr><td>12</td><td>Glad2Glow Facial Wash Charcoal</td><td>Skincare</td><td>Rp750,33 JT</td><td>19.677</td><td class="pos">+35,8%</td><td>3%</td><td>34,5%</td></tr>
+    <tr><td>13</td><td>TIMEPHORIA Stellar Dust Stain</td><td>Makeup</td><td>Rp689,98 JT</td><td>11.468</td><td class="pos">+32,1%</td><td>5%</td><td>18,2%</td></tr>
+    <tr><td>14</td><td>TIMEPHORIA Eternal Lip Matte</td><td>Makeup</td><td>Rp1,02 M</td><td>17.825</td><td class="pos">+19,3%</td><td>5%</td><td>21,8%</td></tr>
+    <tr><td>15</td><td>NCO Onyx EDP</td><td>Parfum</td><td>Rp777,60 JT</td><td>35.404</td><td class="pos">+16,8%</td><td>10%</td><td>23,1%</td></tr>
+  </table>
+  </div>
+
+  <div class="note cy"><b>📖 Cara baca konsentrasi:</b> angka % = porsi GMV 30 hari yang dikuasai 3 kreator teratas. Makin kecil = makin nyebar = makin gampang buat kreator baru dapet slice. Di bawah 20% itu "panggung terbuka"; 30-40% masih oke tapi udah ada pemain gede.</div>
+
+  <div class="sect-h">👀 Watchlist — Rame Tapi Masih Dikuasai Top Creator</div>
+  <div class="tablewrap">
+  <table class="cmp">
+    <tr><th>Produk</th><th>Pendapatan</th><th>Terjual</th><th>Growth</th><th>Konsentrasi</th><th>Catatan</th></tr>
+    <tr><td>JJ Glow Sabun Gluta (satuan)</td><td>Rp1,72 M</td><td>65.566</td><td class="neg">-39,4%</td><td class="neg">49,2%</td><td>Volume raksasa tapi jenuh — masuk lewat versi bundle (rank 4)</td></tr>
+    <tr><td>Glad2Glow All In One Set</td><td>Rp1,19 M</td><td>13.826</td><td class="pos">+16,5%</td><td class="neg">53,2%</td><td>Set gede-nya dikuasai top creator; main di produk satuannya aja</td></tr>
+    <tr><td>Azalea Zaitun Oil + Rosehip</td><td>Rp641,90 JT</td><td>20.476</td><td class="star">+364,2%</td><td class="neg">49,6%</td><td>Meledak banget — cek lagi minggu depan, kalau nyebar langsung gas</td></tr>
+    <tr><td>METOO MW Whitening</td><td>Rp1,19 M</td><td>21.337</td><td class="neg">-35,9%</td><td class="neg">47,1%</td><td>Koreksi + terkonsentrasi — skip dulu</td></tr>
+  </table>
+  </div>
+
+  <div class="note"><b>⚡ Catatan eksekusi:</b> tren paling kuat minggu ini = <b>gluta/brightening bodycare</b> (JJ Glow bundle, gluta scrub, Vaseline UV, Noera — semua growth 80%+). Prioritas: Vaseline UV (+151,9%, brand trust) → GLUTATHIONE scrub (komisi 12%) → JJ Glow bundle. Buat margin harian, Moicare underarm komisi 15% wajib masuk rotasi. Ide out-of-the-box: bikin 1 konten "body brightening routine" yang naruh 3-4 produk body list ini sekaligus dalam 1 video — keranjang kuning rame, AOV naik. TIMEPHORIA double-listing juga enak buat konten compare 2-produk.</div>
+
+  <footer>Riset Produk · Niche Kecantikan Wanita<br>Data: Kalodata · TikTok Shop Indonesia · 4–10 Juli 2026</footer>
+</div></body></html>
